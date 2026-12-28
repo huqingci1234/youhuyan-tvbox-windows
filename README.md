@@ -13,7 +13,7 @@
 四类源执行器 · 双播放内核 · 10-foot UI · 网盘 · 直播 · 聚合搜索
 </p>
 
-[![Release](https://img.shields.io/github/v/release/HF208/muguang-desktop-tvbox?style=for-the-badge&label=release&color=4f8cff&labelColor=0f172a)](https://github.com/huqingci1234/youhuyan-tvbox-windows/releases) [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-4f8cff?style=for-the-badge&labelColor=0f172a)](https://github.com/huqingci1234/youhuyan-tvbox-windows/releases) [![Tauri](https://img.shields.io/badge/Tauri-2-7c6cff?style=for-the-badge&labelColor=0f172a)](https://tauri.app) [![Rust](https://img.shields.io/badge/Rust-1.77.2%2B-7c6cff?style=for-the-badge&labelColor=0f172a)](https://www.rust-lang.org)
+[![Release](https://img.shields.io/github/v/release/huqingci1234/youhuyan-tvbox-windows?style=for-the-badge&label=release&color=4f8cff&labelColor=0f172a)](https://github.com/huqingci1234/youhuyan-tvbox-windows/releases) [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-4f8cff?style=for-the-badge&labelColor=0f172a)](https://github.com/huqingci1234/youhuyan-tvbox-windows/releases) [![Tauri](https://img.shields.io/badge/Tauri-2-7c6cff?style=for-the-badge&labelColor=0f172a)](https://tauri.app) [![Rust](https://img.shields.io/badge/Rust-1.77.2%2B-7c6cff?style=for-the-badge&labelColor=0f172a)](https://www.rust-lang.org)
 
 <br />
 
