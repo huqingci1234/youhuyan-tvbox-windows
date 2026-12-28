@@ -729,7 +729,7 @@ function AboutPanel({ toast }: { toast: PushToast }) {
             </div>
           </div>
           <p className="about__tile-desc">
-            项目托管在 GitHub：HF208/muguang-desktop-tvbox。新版本发布在 Releases，点「检查更新」会自动比对最新版本号。
+            项目托管在 GitHub：huqingci1234/youhuyan-tvbox-windows。此版本的更新信息和正式安装包均以本仓库 Releases 为准。
           </p>
           <div className="about__tile-foot">
             <Focusable
@@ -746,7 +746,7 @@ function AboutPanel({ toast }: { toast: PushToast }) {
               group="panel"
               className="btn btn--ghost about__tile-btn"
               onActivate={() => {
-                void openExternal('https://github.com/HF208/muguang-desktop-tvbox').catch((e) =>
+                void openExternal('https://github.com/huqingci1234/youhuyan-tvbox-windows').catch((e) =>
                   toast(errText(e), 'error'),
                 )
               }}
