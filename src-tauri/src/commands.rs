@@ -4548,7 +4548,7 @@ pub async fn runtime_stats(state: State<'_, Arc<AppState>>) -> Result<serde_json
 
 /// 软件发布入口（GitHub 仓库 / Releases）。
 ///
-/// 2026-12-23 起「检查更新」指向 GitHub 仓库 <https://github.com/HF208/muguang-desktop-tvbox>，
+/// 当前尤湖沿 Windows TVBox 的「检查更新」指向本项目 GitHub 仓库 <https://github.com/huqingci1234/youhuyan-tvbox-windows>，
 /// 不再列网盘下载入口。`check_update` 会先查 GitHub Releases API 的最新 tag 与当前版本比较，
 /// 网络不可达时退回只给仓库/Releases 两个静态入口，不会报错。
 pub struct ReleaseMirror {
@@ -4561,12 +4561,12 @@ pub struct ReleaseMirror {
 }
 
 /// GitHub 仓库主页。
-pub const RELEASE_REPO: &str = "https://github.com/HF208/muguang-desktop-tvbox";
+pub const RELEASE_REPO: &str = "https://github.com/huqingci1234/youhuyan-tvbox-windows";
 /// GitHub Releases 列表页。
-pub const RELEASE_PAGE: &str = "https://github.com/HF208/muguang-desktop-tvbox/releases";
+pub const RELEASE_PAGE: &str = "https://github.com/huqingci1234/youhuyan-tvbox-windows/releases";
 /// GitHub 最新 Release API。
 const RELEASE_LATEST_API: &str =
-    "https://api.github.com/repos/HF208/muguang-desktop-tvbox/releases/latest";
+    "https://api.github.com/repos/huqingci1234/youhuyan-tvbox-windows/releases/latest";
 
 /// 静态发布入口，顺序即展示顺序（第一个为主推）。
 pub const RELEASE_MIRRORS: &[ReleaseMirror] = &[
