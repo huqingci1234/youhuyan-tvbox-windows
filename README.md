@@ -13,7 +13,7 @@
 四类源执行器 · 双播放内核 · 10-foot UI · 网盘 · 直播 · 聚合搜索
 </p>
 
-[![Release](https://img.shields.io/github/v/release/HF208/muguang-desktop-tvbox?style=for-the-badge&label=release&color=4f8cff&labelColor=0f172a)](https://github.com/HF208/muguang-desktop-tvbox/releases) [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-4f8cff?style=for-the-badge&labelColor=0f172a)](https://github.com/HF208/muguang-desktop-tvbox/releases) [![Tauri](https://img.shields.io/badge/Tauri-2-7c6cff?style=for-the-badge&labelColor=0f172a)](https://tauri.app) [![Rust](https://img.shields.io/badge/Rust-1.77.2%2B-7c6cff?style=for-the-badge&labelColor=0f172a)](https://www.rust-lang.org)
+[![Release](https://img.shields.io/github/v/release/HF208/muguang-desktop-tvbox?style=for-the-badge&label=release&color=4f8cff&labelColor=0f172a)](https://github.com/huqingci1234/youhuyan-tvbox-windows/releases) [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-4f8cff?style=for-the-badge&labelColor=0f172a)](https://github.com/huqingci1234/youhuyan-tvbox-windows/releases) [![Tauri](https://img.shields.io/badge/Tauri-2-7c6cff?style=for-the-badge&labelColor=0f172a)](https://tauri.app) [![Rust](https://img.shields.io/badge/Rust-1.77.2%2B-7c6cff?style=for-the-badge&labelColor=0f172a)](https://www.rust-lang.org)
 
 <br />
 
@@ -29,60 +29,14 @@
 
 <div align="center">
 
-[![下载 v0.2.8](https://img.shields.io/badge/⬇_下载_v0.2.8-muguang--v0.2.8.7z-4f8cff?style=for-the-badge&labelColor=0f172a)](https://github.com/HF208/muguang-desktop-tvbox/releases/download/v0.2.8/muguang-v0.2.8.7z) [![GitHub Releases](https://img.shields.io/badge/全部版本-GitHub_Releases-7c6cff?style=for-the-badge&logo=github&labelColor=0f172a)](https://github.com/HF208/muguang-desktop-tvbox/releases)
-
-<br />
-
-**最新版本 v0.2.8** &nbsp;·&nbsp; **207.6 MB** &nbsp;·&nbsp; Windows 便携版（7z 整卷）
-MD5 校验：`54123802F3CA340E90BE89CFC0B3C7B3`
+[![GitHub Releases](https://img.shields.io/badge/全部版本-GitHub_Releases-7c6cff?style=for-the-badge&logo=github&labelColor=0f172a)](https://github.com/huqingci1234/youhuyan-tvbox-windows/releases)
 
 </div>
 
-> [!TIP]
-> **正式发布包是空壳离线版**：不含任何订阅、网盘账号、Cookie、观看历史、偏好设置、缓存或日志记录，首次启动会弹出免责声明；内置豆瓣源，零订阅也能看到首页推荐。
-> `mpv`、JRE、Python、Node 等运行时全部随包提供，**解压即用，无需联网下载**。
-
-### 三步开始使用
-
-> Windows，需先安装 [7-Zip](https://www.7-zip.org/)。
-
-```diff
-+ 1. 下载 muguang-v0.2.8.7z
-+ 2. 右键 → 7-Zip → 解压到任意目录
-+ 3. 双击 暮光.exe 即可运行（便携版，无需安装）
-```
-
-> [!IMPORTANT]
-> **解压后请保持目录结构完整**：`runtime/`、`sidecars/`、`dist/` 必须与 `暮光.exe` 同级，否则 JAR / Python / JS 源将无法启动。
-
-```text
-暮光/
-├─ 暮光.exe
-├─ runtime/      双播放内核 · JRE · Python · Node
-├─ sidecars/     python-host · drpy-host · java-host · schema
-└─ dist/         前端静态资源
-```
-
-<details>
-<summary><b>📦 历史版本下载与 MD5 校验</b></summary>
-
-<br />
-
-| 版本 | 安装包 | 体积 | MD5 |
-|:---:|:---|:---:|:---:|
-| **v0.2.8（最新）** | [muguang-v0.2.8.7z](https://github.com/HF208/muguang-desktop-tvbox/releases/download/v0.2.8/muguang-v0.2.8.7z) | 207.6 MB | `54123802F3CA340E90BE89CFC0B3C7B3` |
-| v0.2.7 | [muguang-v0.2.7.7z](https://github.com/HF208/muguang-desktop-tvbox/releases/download/v0.2.7/muguang-v0.2.7.7z) | 207.6 MB | `73EC6BF64F7130E3615E75409E544920` |
-| v0.2.6 | [muguang-v0.2.6.7z](https://github.com/HF208/muguang-desktop-tvbox/releases/download/v0.2.6/muguang-v0.2.6.7z) | 207.6 MB | `937040F7144B5F3D7939A221669EB6D9` |
-| v0.2.5 | [muguang-v0.2.5.7z](https://github.com/HF208/muguang-desktop-tvbox/releases/download/v0.2.5/muguang-v0.2.5.7z) | 207.6 MB | `226F45E67521D21608F1E94E50A78E46` |
-| v0.2.4 | [muguang-v0.2.4.7z](https://github.com/HF208/muguang-desktop-tvbox/releases/download/v0.2.4/muguang-v0.2.4.7z) | 207.6 MB | `F662EADA2173672F0DE5B83EA5CB66FE` |
-| v0.2.3 | [muguang-v0.2.3.7z](https://github.com/HF208/muguang-desktop-tvbox/releases/download/v0.2.3/muguang-v0.2.3.7z) | 207.6 MB | `CEE664EB25FDC8ED3DDDCC6C60D1C456` |
-| v0.2.2 | [muguang-v0.2.2.7z](https://github.com/HF208/muguang-desktop-tvbox/releases/download/v0.2.2/muguang-v0.2.2.7z) | 207.6 MB | `641DA1920464F32A575EAA3BBF541DD5` |
-| v0.2.1 | [muguang-v0.2.1.7z](https://github.com/HF208/muguang-desktop-tvbox/releases/download/v0.2.1/muguang-v0.2.1.7z) | 207.6 MB | `5CAD3C916B8F4E5B46DDF4E44F30A930` |
-| v0.2.0 | [muguang-v0.2.0.7z](https://github.com/HF208/muguang-desktop-tvbox/releases/download/v0.2.0/muguang-v0.2.0.7z) | 215.3 MB | `E59EED12ED3157C7942A29EE796B26E4` |
-| v0.1.2 | [muguang-v0.1.2.7z](https://github.com/HF208/muguang-desktop-tvbox/releases/download/v0.1.2/muguang-v0.1.2.7z) | 208.6 MB | `110E6CD65326832B97AF176990ABF7D3` |
-| v0.1.1 | [muguang-v0.1.1.7z](https://github.com/HF208/muguang-desktop-tvbox/releases/download/v0.1.1/muguang-v0.1.1.7z) | 162.5 MB | `4FDAA93A47CCACACE3FCEBED58C768C1` |
-
-</details>
+> **尤湖沿 Windows TVBox 独立版本正在配置 Windows 构建与发布。**
+> 当前仓库尚未上传本项目自己的安装包，因此暂不提供可下载的安装文件。完成构建后，正式安装包只会发布在本仓库的 [Releases](https://github.com/huqingci1234/youhuyan-tvbox-windows/releases) 页面；应用内检查更新也只查询本仓库。
+>
+> 原项目的历史版本及其校验值不代表本项目的构建产物，故不在此处提供为本项目下载链接。
 
 ---
 
